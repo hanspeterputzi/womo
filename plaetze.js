@@ -133,4 +133,12 @@ export const PLAETZE = [
     hinweis: 'Komfort Plus 2027 buchbar 16.4.–31.10., mind. 2–3 Nächte je nach Datum. Strom 6 A, Kabel mitbringen. Ab 14 Uhr. Keine Kreditkarten. Rückzahlung nur mit Storno-Versicherung. Hunde an der Leine.',
     link: 'https://www.mosel-camping-platz.de/de/unsere-camping-parks/camping-wolf', foto: 'platz-wolf.jpg', lat: 49.981, lon: 7.1037,
   },
+  {
+    id: 'grenen-strand', titel: 'First Camp Grenen Strand', ort: 'Skagen', land: 'Dänemark', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Beim Buchen: Stellplatz bis max. 5 m passt nicht (Pössl 5,41 m). Mindestens «max. 6 m» wählen.',
+    text: 'Direkt am Meer mit Sandstrand, nahe Skagen (ca. 1,5–2 km). Strand und Veloroute (Vestkystruten) führen nach Grenen, wo Nord- und Ostsee zusammentreffen. Restaurant ca. 1,5 km, Brötchenservice am Platz.',
+    preis: '2027: ab EUR 35.73 (Nebensaison) bzw. 50.98 (Hochsaison), Paar, mit Strom, laut PiNCAMP', preisStand: '2026-11-28', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Öffnung 2027 beim Platz fragen (Angaben verschieden). Bei Grenen Baden streng verboten (Strömung). WC-Kassette bei der Rezeption, Grauwasser vorher klären. Im Sommer früh buchen.',
+    link: 'https://firstcamp.de/reiseziele/grenen-strand-skagen', foto: 'platz-grenen.jpg', lat: 57.7314, lon: 10.6218,
+  },
 ];
