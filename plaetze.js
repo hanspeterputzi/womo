@@ -102,4 +102,12 @@ export const PLAETZE = [
     hinweis: 'Laut Platz ganzjährig offen, ab 1 Nacht, 40 Plätze. Reservation nur ab 10 Tagen Aufenthalt. Nur Wohnmobile mit eigenem WC. Strom 6 A inkl. 4 kWh. Dusche EUR 1.50, WC EUR 0.50. Gastro-Zeiten prüfen.',
     link: 'https://www.wohnmobilpark-silbersee.de/', foto: 'platz-silbersee.jpg', lat: 50.9842, lon: 9.3478,
   },
+  {
+    id: 'thakgil', titel: 'Camping Þakgil (Thakgil)', ort: 'Vík í Mýrdal (Südisland)', land: 'Island', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Anfahrt: holprige Schotterstrasse 214 mit Schlaglöchern, nur im Sommer. Langsam fahren, Zustand auf road.is prüfen.',
+    text: 'Grünes Tal zwischen steilen Bergen beim Gletscher Mýrdalsjökull, kleiner Bach durch den Platz. Markierte Wanderwege direkt ab Platz, auch zum Wasserfall. Essraum mit Grill und Kamin in einer Höhle.',
+    preis: '2027 noch offen. Richtwert: ISK 3000 pro Person ab 12 Jahren (1 Dusche pro Nacht), Strom ISK 1000', preisStand: '2026-11-28', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Nur Sommer, Daten 2027 offen. Kein Restaurant, Einkauf in Vík. Rund 5 km östlich von Vík bei Höfðabrekka abbiegen. Kontakt: helga@thakgil.is, +354 893 4889.',
+    link: 'https://www.thakgil.is/?lang=en', foto: 'platz-thakgil.jpg', lat: 63.5305, lon: -18.8893,
+  },
 ];
