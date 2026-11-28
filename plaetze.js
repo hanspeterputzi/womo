@@ -56,7 +56,7 @@ export const PLAETZE = [
     id: 'gasslihof', titel: 'GassliHOF Camp', ort: 'Thalkirch, Safiental', land: 'Schweiz', region: 'Surselva', art: 'Stellplatz',
     text: 'Am Fluss Rabiusa auf 1700 m beim Hof, mit Bergsicht. Restaurant im Gasthof mit eigenem Fleisch, Hofladen. Wanderung zum Wasserfall Z’Hinderst. E-Bike-Etappe Ilanz–Thalkirch (42 km, 1800 Höhenmeter).',
     preis: 'ab CHF 39 (1 Person, ohne Kurtaxe)', preisStand: '2026-11-26', strom: 'ja', wc: 'ja', dusche: 'ja',
-    hinweis: '1 Platz. Kabel mitbringen, nur Grauwasser entsorgen, Abfall mitnehmen. Check-in 16–20, Abreise bis 14 Uhr. Gasthof zu: 26.10.–25.12.2026. Schmale Talstrasse mit Tunnels.',
+    hinweis: '1 Platz. Kabel mitbringen, nur Grauwasser entsorgen, Abfall mitnehmen. Check-in 16–20, Abreise bis 14 Uhr. Öffnungszeiten Gasthof 2027 vorher prüfen. Schmale Talstrasse mit Tunnels.',
     link: 'https://nomady.camp/cabin/gasslihof-camp-773', foto: 'platz-gasslihof.jpg', lat: 46.6315, lon: 9.2766,
   },
   {
@@ -68,7 +68,7 @@ export const PLAETZE = [
   },
   {
     id: 'horw', titel: 'TCS Camping Luzern-Horw', ort: 'Horw (Luzern)', land: 'Schweiz', region: 'übrige Schweiz', art: 'Campingplatz',
-    text: 'Am Vierwaldstättersee, Seebad rund 100 m (laut TCS für Gäste gratis). Buvette auf dem Platz, Badirestaurant im Seebad (2026: 25.4.–13.9.). Velorunde Horwer Halbinsel (15 km) ab Camping, Veloweg am See nach Hergiswil. Naturweg am Naturschutzgebiet. Gratis-ÖV mit Gästekarte Luzern.',
+    text: 'Am Vierwaldstättersee, Seebad rund 100 m (laut TCS für Gäste gratis). Buvette auf dem Platz, Badirestaurant im Seebad. Velorunde Horwer Halbinsel (15 km) ab Camping, Veloweg am See nach Hergiswil. Naturweg am Naturschutzgebiet. Gratis-ÖV mit Gästekarte Luzern.',
     preis: 'ab CHF 52.20 (Nebensaison) bzw. 66.20 (Hochsaison), 2 Personen, 2027 laut PiNCAMP', preisStand: '2026-11-27', strom: 'ja', wc: 'ja', dusche: 'ja',
     hinweis: '«Standard» oder «Premium». 25.3.–10.10. (PiNCAMP). Ab 13.30, Abreise bis 11 Uhr. Ein-/Ausfahrt nur bei offener Rezeption. 5.–7.6.2027 mind. 2 Nächte. Entsorgungsstation. Nahe Autobahn A2.',
     link: 'https://camping.tcs.ch/de/campingplaetze/tcs-camping-luzern-horw/', foto: 'platz-horw.jpg', lat: 47.0122, lon: 8.3108,
@@ -91,8 +91,8 @@ export const PLAETZE = [
     id: 'il-rospo', titel: 'Camping Il Rospo', ort: 'Moneglia (Ligurien)', land: 'Italien', region: 'Ausland', art: 'Campingplatz',
     warnung: 'Anfahrt vorher klären: Küstentunnel ab Sestri Levante seit 2025 gesperrt, Bahnunterführung eng und niedrig. Platz max. 5,5 m (Pössl 5,41 m ohne Veloträger).',
     text: 'Terrassenplätze direkt am Meer mit Meerblick an der Felsküste. Rund 10 Minuten zu Fuss am Meer entlang ins Zentrum von Moneglia (Blaue Flagge). Snack-Bar und Brötchenservice.',
-    preis: 'EUR 40–58 (Camper, 2 Personen, ohne Kurtaxe), Preisliste 2026', preisStand: '2026-11-28', strom: 'ja', wc: 'ja', dusche: 'ja',
-    hinweis: 'Strom laut Preisliste EUR 3/Tag, laut Webseite inbegriffen. Saison 2026: 27.3.–15.11. Abreise bis 11 Uhr. Chemie-WC-Entsorgung. Hunde mit Bedingungen.',
+    preis: '2027 noch offen. Richtwert: EUR 40–58 (Camper, 2 Personen, ohne Kurtaxe)', preisStand: '2026-11-28', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Preise und Saison 2027 vor dem Buchen anfragen. Strom je nach Angabe inbegriffen oder EUR 3/Tag. Abreise bis 11 Uhr. Chemie-WC-Entsorgung. Hunde mit Bedingungen.',
     link: 'https://www.campingilrospo.it/', foto: 'platz-il-rospo.jpg', lat: 44.2323, lon: 9.4974,
   },
 ];
