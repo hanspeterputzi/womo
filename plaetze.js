@@ -125,4 +125,12 @@ export const PLAETZE = [
     hinweis: 'Offen 2.4.–26.9.2027. Sonst meist mindestens 2 Nächte (5.–9.5.: 3). Terrassenplätze 80–100 m², wenig Schatten. Strom 16 A, blauer CEE-Stecker. Hunde EUR 7/Tag. Fahrzeugmasse beim Buchen angeben.',
     link: 'https://www.camping-panorama.com/campingplatz-frankreich-butch-arcachon', foto: 'platz-pyla.jpg', lat: 44.5751, lon: -1.2233,
   },
+  {
+    id: 'wolf', titel: 'Moselcamping Wolf', ort: 'Traben-Trarbach, Ortsteil Wolf (Mosel)', land: 'Deutschland', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Beim Buchen: «Premium» ist ausser im Winter nicht für Wohnmobile. Classic, Komfort und Komfort Plus: bis 8,50 m Länge.',
+    text: 'Direkt an der Mosel in der Flussschleife, Weinberge rundherum, Badesteg im Sommer. Moselradweg beim Platz, Velo- und E-Bike-Verleih, Ladestation. Wanderwege durch Weinberge und Wälder. Bistro-Terrasse am Fluss.',
+    preis: '2027: EUR 38–41 pro Nacht (Komfort bzw. Komfort Plus, 2 Personen, Juni/Juli), plus Kurtaxe EUR 2 pro Person', preisStand: '2026-11-28', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Komfort Plus 2027 buchbar 16.4.–31.10., mind. 2–3 Nächte je nach Datum. Strom 6 A, Kabel mitbringen. Ab 14 Uhr. Keine Kreditkarten. Rückzahlung nur mit Storno-Versicherung. Hunde an der Leine.',
+    link: 'https://www.mosel-camping-platz.de/de/unsere-camping-parks/camping-wolf', foto: 'platz-wolf.jpg', lat: 49.981, lon: 7.1037,
+  },
 ];
