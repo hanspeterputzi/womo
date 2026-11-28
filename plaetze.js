@@ -155,4 +155,11 @@ export const PLAETZE = [
     hinweis: 'Camp 2 im Aufbau: Entsorgung und Sauna laut Platz noch nicht fertig (Entsorgung bei Camp 1). Strom an 8 Plätzen. Kein Laden im Dorf. Check-in rund um die Uhr. Storno gratis bis 24 Std. vorher.',
     link: 'https://campmefjord.no/en/camp-2/', foto: 'platz-mefjord.jpg', lat: 69.5219, lon: 17.4352,
   },
+  {
+    id: 'sudersand', titel: 'Sudersand Resort', ort: 'Fårö (Gotland)', land: 'Schweden', region: 'Ausland', art: 'Campingplatz',
+    text: 'Langer weisser Sandstrand an der Ostsee, Stellplätze teils direkt am Strand. Veloverleih auf Fårö, Spaziergänge am Strand und im Naturschutzgebiet Ullahau. Restaurant «Majkens Kök» (Tapas, Pizza) am Platz, nur zeitweise offen.',
+    preis: '2027: SEK 375 (8.6.) bzw. 595–715 (13.7.) pro Nacht, 2 Erwachsene, mit Strom', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Strandcamping 30.4.–30.9., im Juli mind. 2 Nächte (Stichprobe). Plätze ca. 10 x 10 m. Dusche SEK 5/2 Min. Fähre Fårösund–Fårö gratis, 6 Min., im Sommer Wartezeit. Mittsommer ab 25 Jahren.',
+    link: 'https://www.sudersand.se/de', foto: 'platz-sudersand.jpg', lat: 57.9526, lon: 19.2433,
+  },
 ];
