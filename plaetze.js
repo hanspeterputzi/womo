@@ -169,4 +169,11 @@ export const PLAETZE = [
     hinweis: 'Offen 23.4.–20.9.2027. Min. 2 Nächte (Hochsaison laut FAQ 1 Woche). Länge beim Buchen nennen. 80 m², laut Gästen teils schräg. Strom 6 A. Rückzahlung nur mit Versicherung. +33494842375',
     link: 'https://www.campasun.eu/aigle/le-camping', foto: 'platz-aigle.jpg', lat: 43.7772, lon: 6.2456,
   },
+  {
+    id: 'tobisvik', titel: 'Tobisviks Camping', ort: 'Simrishamn (Österlen)', land: 'Schweden', region: 'Ausland', art: 'Campingplatz',
+    text: 'Direkt am Meer mit Sandstrand. Rad- und Fussweg an der Küste ins Städtchen Simrishamn (ca. 2 km). Foodtruck mit Essen am Platz, Café gegenüber. Eigener Platzteil nur für Wohnmobile.',
+    preis: '2027: SEK 334 (3.–10.6.) bzw. 515 (8.–15.7.) pro Nacht, Wohnmobilplatz mit Strom, 2 Personen', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Laut Platz ganzjährig offen. 6 x 9 m, rückwärts. Dusche kostet. Nur Karte/Swish. Buchen ab 18, Mittsommer ab 23 und Do–So. Storno-Geld nur mit Versicherung. Hunde an der Leine.',
+    link: 'https://tobisvikscamping.se/de/', foto: 'platz-tobisvik.jpg', lat: 55.5695, lon: 14.3373,
+  },
 ];
