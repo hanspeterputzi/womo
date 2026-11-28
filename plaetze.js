@@ -190,4 +190,12 @@ export const PLAETZE = [
     hinweis: 'Neu bei First Camp, Regeln können ändern. 11.–18.7. keine Anreise buchbar. Stellplatz nicht immer offen (März, Okt.). Plätze schmal, kein Vorzelt. Dusche kostet. Buchen ab 18. +46406024020',
     link: 'https://falsterboresort.se/de/', foto: 'platz-falsterbo.jpg', lat: 55.3983, lon: 12.8633,
   },
+  {
+    id: 'rocchetta', titel: 'Camping Rocchetta', ort: 'Cortina d’Ampezzo (Dolomiten)', land: 'Italien', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Sommer: keine Reservation, wer zuerst kommt. Mindestens 3 Nächte, kürzer nur auf Nachfrage vor Ort.',
+    text: 'Am Fluss Boite in den Wiesen, mitten in den Dolomiten. Dolomiten-Radweg 800 m. Panorama-Fussweg ins Zentrum von Cortina (20 Min.), Wanderungen Richtung Croda da Lago ab Platz. Bar mit Terrasse am Platz, Restaurant ca. 1 km.',
+    preis: '2027: Sommerpreis fehlt noch, Richtwert EUR 39–51. Winter 6.1.–31.3.: EUR 52 (Camper, 2 Personen, ohne Kurtaxe)', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Winter 2026/27 ab 4.12. (Platzseite: 6.12.), Reservation per E-Mail. Strom 3 A. Max. 7,5 m. Camper-Service. Kurtaxe EUR 2 p. P., max. 5 Nächte. Abreise bis 12 Uhr. +39 0436 5063',
+    link: 'https://www.campingrocchetta.it/de/', foto: 'platz-rocchetta.jpg', lat: 46.5234, lon: 12.1335,
+  },
 ];
