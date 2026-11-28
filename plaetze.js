@@ -110,4 +110,11 @@ export const PLAETZE = [
     hinweis: 'Nur Sommer, Daten 2027 offen. Kein Restaurant, Einkauf in Vík. Rund 5 km östlich von Vík bei Höfðabrekka abbiegen. Kontakt: helga@thakgil.is, +354 893 4889.',
     link: 'https://www.thakgil.is/?lang=en', foto: 'platz-thakgil.jpg', lat: 63.5305, lon: -18.8893,
   },
+  {
+    id: 'lofoten-beach', titel: 'Lofoten Beach Camp', ort: 'Ramberg (Lofoten)', land: 'Norwegen', region: 'Ausland', art: 'Campingplatz',
+    text: 'Direkt am weissen Sandstrand mit Blick aufs offene Meer, Mitternachtssonne. Wanderwege, Velovermietung. Restaurant «Lofoten Beach Bar» am Platz (Frühstück, Mittag, Abend). Sauna.',
+    preis: '2027 noch offen. Richtwert: NOK 480 (Wohnmobil bis 8 m, 2 Personen), Strom NOK 50', preisStand: '2026-11-28', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Keine Reservation für Camper: in der Hochsaison vor 18 Uhr da sein. Wieder offen ab 15.1. (andere Angabe: Camping 1.2.–1.11.). Abreise bis 12 Uhr. Grauwasser und Chemie-WC. Hunde an der Leine.',
+    link: 'https://www.lofotenbeachcamp.no/', foto: 'platz-lofoten-beach.jpg', lat: 68.1038, lon: 13.2923,
+  },
 ];
