@@ -117,4 +117,12 @@ export const PLAETZE = [
     hinweis: 'Keine Reservation für Camper: in der Hochsaison vor 18 Uhr da sein. Wieder offen ab 15.1. (andere Angabe: Camping 1.2.–1.11.). Abreise bis 12 Uhr. Grauwasser und Chemie-WC. Hunde an der Leine.',
     link: 'https://www.lofotenbeachcamp.no/', foto: 'platz-lofoten-beach.jpg', lat: 68.1038, lon: 13.2923,
   },
+  {
+    id: 'panorama-pyla', titel: 'Yelloh! Village Panorama du Pyla', ort: 'Pyla-sur-Mer (Arcachon)', land: 'Frankreich', region: 'Ausland', art: 'Campingplatz',
+    warnung: '10.7.–27.8.2027 mit Reservation mindestens 10 Nächte (3.–9.7. und 28.8.–11.9.: 7 Nächte).',
+    text: 'Am Atlantik direkt bei der Düne von Pilat, Meerblick. Sandweg zur Düne, zum Strand Treppe mit rund 60 Höhenmetern. Radweg Biscarrosse–Düne (ca. 25 km, hügelig) führt vorbei. Restaurant «Le Panorama» mit Aussicht.',
+    preis: '2027: EUR 35.10 (Juni, Frühbucher) bis 57.30 (Juli), 2 Personen, mit Strom, ohne Kurtaxe', preisStand: '2026-11-28', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 2.4.–26.9.2027. Sonst meist mindestens 2 Nächte (5.–9.5.: 3). Terrassenplätze 80–100 m², wenig Schatten. Strom 16 A, blauer CEE-Stecker. Hunde EUR 7/Tag. Fahrzeugmasse beim Buchen angeben.',
+    link: 'https://www.camping-panorama.com/campingplatz-frankreich-butch-arcachon', foto: 'platz-pyla.jpg', lat: 44.5751, lon: -1.2233,
+  },
 ];
