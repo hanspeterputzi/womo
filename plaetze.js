@@ -87,4 +87,12 @@ export const PLAETZE = [
     hinweis: '«Standard» (bis 6 m), Strom 3–6 A. Juli und teils Wochenende mind. 2 Nächte. Saison 25.3.–10.10.2027. Ab 14, Abreise bis 11.30 Uhr. Entsorgung. Max. 2 Hunde.',
     link: 'https://camping.tcs.ch/de/campingplaetze/tcs-camping-flaach-am-rhein/', foto: 'platz-flaach.jpg', lat: 47.5789, lon: 8.5819,
   },
+  {
+    id: 'il-rospo', titel: 'Camping Il Rospo', ort: 'Moneglia (Ligurien)', land: 'Italien', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Anfahrt vorher klären: Küstentunnel ab Sestri Levante seit 2025 gesperrt, Bahnunterführung eng und niedrig. Platz max. 5,5 m (Pössl 5,41 m ohne Veloträger).',
+    text: 'Terrassenplätze direkt am Meer mit Meerblick an der Felsküste. Rund 10 Minuten zu Fuss am Meer entlang ins Zentrum von Moneglia (Blaue Flagge). Snack-Bar und Brötchenservice.',
+    preis: 'EUR 40–58 (Camper, 2 Personen, ohne Kurtaxe), Preisliste 2026', preisStand: '2026-11-28', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Strom laut Preisliste EUR 3/Tag, laut Webseite inbegriffen. Saison 2026: 27.3.–15.11. Abreise bis 11 Uhr. Chemie-WC-Entsorgung. Hunde mit Bedingungen.',
+    link: 'https://www.campingilrospo.it/', foto: 'platz-il-rospo.jpg', lat: 44.2323, lon: 9.4974,
+  },
 ];

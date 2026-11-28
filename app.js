@@ -9,10 +9,10 @@ import {
   ORT_PRO_JAHR, ORT_TEXT_MIN, ORT_TEXT_MAX, ORT_PRAKTISCH_MAX, ORT_ARTEN, ORT_LAENDER, ORT_FAVORIT_AB, pruefeOrt, ortStand, ortReihenfolge,
   PLATZ_ARTEN, PLATZ_REGIONEN, PLATZ_TEXT_MAX, PLATZ_PREIS_MAX, PLATZ_HINWEIS_MAX, pruefePlatz, schweizmobilLink, ortsname,
   achtJahrePlan, pruefeFahrfreigabe, fahrfreigabeStand, jahreSeit, FAHRFREIGABE_STATUS, ERLASS_CHF, zahlungenAusJournal, zuBuchen, wunschGebucht, kontenListe, buchVorlagen, BUCH_TEXT_MAX, pruefeBuchsatz, kontoSalden, erfolgsrechnung, bilanz, kontoblatt,
-} from './regeln.js?v=20261127c';
-import * as S from './speicher.js?v=20261127c';
-import { PLAETZE } from './plaetze.js?v=20261127c';
-import * as PV from './preise.js?v=20261127c';
+} from './regeln.js?v=20261128a';
+import * as S from './speicher.js?v=20261128a';
+import { PLAETZE } from './plaetze.js?v=20261128a';
+import * as PV from './preise.js?v=20261128a';
 const VER = (() => { try { return new URL(import.meta.url).searchParams.get('v') || '0'; } catch { return '0'; } })();
 // Offline-Speicher: haelt die Notfallkarte bereit, auch ohne Netz (sw.js).
 try { if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then(() => fetch('notfall.html?v=' + VER).catch(() => {})).catch(() => {}); } catch {}
@@ -349,6 +349,7 @@ function unterwegs() {
   };
   app.innerHTML = rahmen(`${seitenkopf('Reisen')}${verboteBox()}
   ${platzKarte()}
+  ${platzKarte(true)}
   ${orteKarte()}
   <div class="karte"><p class="titel">Wo übernachten?</p>${ORTE.map(([c, ic, t, w, hin, gruppen]) => {
       const kopf = `<span class="u-ic ${c}">${SVG(ic)}</span><div class="u-tx"><strong>${h(t)}</strong><span>${h(w)}</span><span class="u-hint ${c}">${h(hin)}</span></div>`;
@@ -2125,26 +2126,31 @@ async function smOrten(p) {
     const t = (await r.json()).results?.[0]?.attrs; if (t) a.href = schweizmobilLink(t); } catch {}
 }
 const plWarn = (p) => (p.warnung ? `<span class="pl-warn">${h(p.warnung)}</span>` : '');
-function platzKarte() {
-  const l = platzListe();
+const PL_LAENDER = ['Italien', 'Frankreich', 'Österreich', 'Deutschland']; // immer sichtbar, weitere Länder erscheinen mit dem ersten Platz
+const offenGemerkt = (key) => { try { return localStorage.getItem(key) !== '0'; } catch { return true; } };
+function platzKarte(ausland = false) {
+  const l = platzListe().filter((p) => (p.land !== 'Schweiz') === ausland);
   const kachel = (p) => `<button class="ort" data-platz="${h(p.id)}"><span class="ort-bild">${p.foto ? `<img src="${h(p.foto)}" alt="" loading="lazy">` : `<span class="pl-leer"><svg viewBox="0 0 24 24" aria-hidden="true">${PL_BERG}</svg></span>`}</span>
     <span class="ort-tx">${plWarn(p)}<strong>${h(p.titel)}${p.fest ? '' : neuPille(p)}</strong><small>${h(p.ort)} · ${h(p.land)} · ${h(p.art)}</small><span class="pl-preis">${h(p.preis)}</span><span class="pl-syms">${plSym(p.strom, 'Strom')}${plSym(p.wc, 'WC')}${plSym(p.dusche, 'Dusche')}</span><span class="ort-bes">${h(p.text)}</span></span></button>`;
-  let offen = true; try { offen = localStorage.getItem('womo-pl-auf') !== '0'; } catch {}
-  return `<details class="karte ort-karte pl-auf" id="pl_auf" ${offen ? 'open' : ''}><summary><span class="titel">Highlights für 2–3 Nächte</span><b>${l.length}</b></summary>
-    ${darfPlatz() ? '<div style="margin:8px 0 0"><button class="t-plus lang" id="pl_neu">＋ Platz</button></div>' : ''}
-    <p class="info" style="margin:8px 0 10px">Besonders schöne Plätze, für die sich schon ein verlängertes Wochenende lohnt.</p>
-    ${(() => { let reg = {}; try { reg = JSON.parse(localStorage.getItem('womo-pl-reg') || '{}'); } catch {} const namen = [...PLATZ_REGIONEN, ...(l.some((p) => p.region === 'Ausland') ? ['Ausland'] : [])];
-      return namen.map((n) => { const m = l.filter((p) => (p.region || 'übrige Schweiz') === n); return `<details class="u-det pl-reg" data-reg="${h(n)}" ${reg[n] ? 'open' : ''}><summary><span>${h(n)}</span><b>${m.length}</b></summary>${m.length ? `<div class="ort-liste">${m.map(kachel).join('')}</div>` : '<p class="info" style="margin:0 0 12px">Noch kein Platz in dieser Region.</p>'}</details>`; }).join(''); })()}
+  const id = ausland ? 'plx_auf' : 'pl_auf';
+  const namen = ausland ? [...PL_LAENDER, ...[...new Set(l.map((p) => p.land))].filter((n) => !PL_LAENDER.includes(n)).sort((x, y) => x.localeCompare(y, 'de'))] : PLATZ_REGIONEN;
+  let reg = {}; try { reg = JSON.parse(localStorage.getItem('womo-pl-reg') || '{}'); } catch {}
+  const gruppe = (n) => { const m = l.filter((p) => (ausland ? p.land : p.region || 'übrige Schweiz') === n), key = ausland ? 'land:' + n : n;
+    return `<details class="u-det pl-reg" data-reg="${h(key)}" ${reg[key] ? 'open' : ''}><summary><span>${h(n)}</span><b>${m.length}</b></summary>${m.length ? `<div class="ort-liste">${m.map(kachel).join('')}</div>` : `<p class="info" style="margin:0 0 12px">Noch kein Platz in ${ausland ? 'diesem Land' : 'dieser Region'}.</p>`}</details>`; };
+  return `<details class="karte ort-karte pl-auf" id="${id}" data-merk="womo-${ausland ? 'plx' : 'pl'}-auf" ${offenGemerkt(`womo-${ausland ? 'plx' : 'pl'}-auf`) ? 'open' : ''}><summary><span class="titel">${ausland ? 'Highlights im Ausland' : 'Highlights für 2–3 Nächte'}</span><b>${l.length}</b></summary>
+    ${darfPlatz() ? `<div style="margin:8px 0 0"><button class="t-plus lang" id="${ausland ? 'plx_neu' : 'pl_neu'}">＋ Platz</button></div>` : ''}
+    <p class="info" style="margin:8px 0 10px">${ausland ? 'Besonders schöne Plätze ausserhalb der Schweiz, nach Ländern.' : 'Besonders schöne Plätze, für die sich schon ein verlängertes Wochenende lohnt.'}</p>
+    ${namen.map(gruppe).join('')}
     <p class="info" style="margin:10px 0 0">Preise ändern sich. Vor der Reise beim Platz prüfen.</p></details>`;
 }
-function platzForm(id) {
+function platzForm(id, landVor = 'Schweiz') {
   const ex = id ? D.plaetze[id] : null;
   if (!darfPlatz()) return hinweis('Plätze trägt nur ' + (D.personen[D.adminId]?.name || 'HP') + ' ein.');
   let foto = ex?.foto || '';
   sheet(`<h3>${ex ? 'Platz ändern' : 'Neuer Platz'}</h3>
   <label for="p_titel">Name des Platzes</label><input id="p_titel" maxlength="60" placeholder="z. B. Camping Morteratsch" value="${h(ex?.titel || '')}">
   <div class="zwei"><div><label for="p_ort">Ort</label><input id="p_ort" maxlength="60" placeholder="z. B. Pontresina" value="${h(ex?.ort || '')}"></div>
-  <div><label for="p_land">Land</label><select id="p_land">${ORT_LAENDER.map((l) => `<option ${l === (ex?.land || 'Schweiz') ? 'selected' : ''}>${h(l)}</option>`).join('')}</select></div></div>
+  <div><label for="p_land">Land</label><select id="p_land">${ORT_LAENDER.map((l) => `<option ${l === (ex?.land || landVor) ? 'selected' : ''}>${h(l)}</option>`).join('')}</select></div></div>
   <div id="p_regwrap"><label for="p_region">Region</label><select id="p_region"><option value="" ${PLATZ_REGIONEN.includes(ex?.region) ? '' : 'selected'}>Bitte wählen</option>${PLATZ_REGIONEN.map((x) => `<option ${x === ex?.region ? 'selected' : ''}>${h(x)}</option>`).join('')}</select></div>
   <label for="p_art">Art</label><select id="p_art">${PLATZ_ARTEN.map((a) => `<option ${a === (ex?.art || 'Campingplatz') ? 'selected' : ''}>${h(a)}</option>`).join('')}</select>
   <label for="p_text">Was macht den Platz besonders? <span id="p_zaehl" style="font-weight:500"></span></label><textarea id="p_text" maxlength="${PLATZ_TEXT_MAX}" placeholder="Lage, Aussicht, See, Umgebung">${h(ex?.text || '')}</textarea>
@@ -2184,13 +2190,13 @@ function platzDetail(id) {
   const eigen = !p.fest && darfPlatz();
   sheet(`${p.foto ? `<img class="w-foto ort-gross" id="pl_fbig" src="${h(p.foto)}" alt="Foto: ${h(p.titel)}">` : ''}
   ${plWarn(p)}<h3 style="margin-top:4px">${h(p.titel)}</h3>
-  <p class="info" style="margin:2px 0 8px">${h(p.ort)} · ${h(p.region || p.land)} · ${h(p.art)}</p>
+  <p class="info" style="margin:2px 0 8px">${h(p.ort)} · ${h(p.land === 'Schweiz' ? p.region || p.land : p.land)} · ${h(p.art)}</p>
   <p style="margin:0 0 10px;font-size:17px">${h(p.text)}</p>
   <p class="pl-preis" style="margin:0 0 2px">${h(p.preis)}</p><p class="info" style="margin:0 0 8px">Preis pro Nacht, Stand ${h(fmt(p.preisStand))}. Vor der Reise beim Platz prüfen.</p>
   <p class="pl-syms" style="margin:0 0 10px">${plSym(p.strom, 'Strom')}${plSym(p.wc, 'WC')}${plSym(p.dusche, 'Dusche')}</p>
   ${p.hinweis ? `<p class="info" style="margin:0 0 10px"><strong>Hinweis:</strong> ${h(p.hinweis)}</p>` : ''}
   <div class="t-akt2"><a class="gross-btn pri" style="display:flex;align-items:center;justify-content:center;text-decoration:none" href="${h(platzKartenLink(p))}" target="_blank" rel="noopener">In der Karte öffnen</a>
-  ${smKnopf(p)}
+  ${p.land === 'Schweiz' ? smKnopf(p) : ''}
   ${p.link ? `<a class="gross-btn" style="display:flex;align-items:center;justify-content:center;text-decoration:none" href="${h(p.link)}" target="_blank" rel="noopener">Webseite öffnen</a>` : ''}
   <a class="gross-btn pri" style="display:flex;align-items:center;justify-content:center;text-decoration:none" href="${h(platzRouteLink(p))}" target="_blank" rel="noopener">Route ab ${platzStart() ? 'meiner Startadresse' : 'Chur'} (Google Maps)</a>
   ${eigen ? '<button class="gross-btn" id="pl_edit">Ändern</button><button class="gross-btn rot" id="pl_del">Löschen</button>' : ''}
@@ -2219,10 +2225,11 @@ function orteKarte() {
   const frei = pruefeOrt({ erfasstVon: ich, erfasstAm: new Date().toISOString() }, { heute: heute(), buchungen: {}, orte: ortListe() }).platzFrei;
   const kachel = ({ o, s }) => `<button class="ort" data-ort="${h(o.id)}"><span class="ort-bild"><img src="${h(o.foto)}" alt="" loading="lazy">${s.favorit ? `<span class="ort-fav"><svg viewBox="0 0 24 24" aria-hidden="true">${ORT_STERN}</svg> Familien-Favorit</span>` : ''}</span>
     <span class="ort-tx"><strong>${h(o.titel)}${neuPille(o)}</strong><small>${h(o.land)} · ${h(o.ort)} · ${h(o.art)}</small><span class="ort-bes">${h(o.text)}</span><small>${s.anzahl ? `✓ bestätigt von ${s.bestaetigt.map((i) => h(D.personen[i]?.name || '?')).join(', ')}` : `von ${h(D.personen[o.erfasstVon]?.name || '?')}`}</small></span></button>`;
-  return `<div class="karte ort-karte"><div class="ort-kopf"><p class="titel" style="margin:0">Unsere besten Orte</p><button class="t-plus lang" id="ort_neu">＋ Ort</button></div>
+  return `<details class="karte ort-karte pl-auf" id="ort_auf" data-merk="womo-ort-auf" ${offenGemerkt('womo-ort-auf') ? 'open' : ''}><summary><span class="titel">Unsere besten Orte</span><b>${reihe.length}</b></summary>
+    <div style="margin:8px 0 10px"><button class="t-plus lang" id="ort_neu">＋ Ort</button></div>
     ${reihe.length ? `<div class="ort-liste">${reihe.map(kachel).join('')}</div>` : '<p class="leer-t" style="margin:6px 0 0">Noch kein Ort. Nach einer Reise, wenn ein Platz wirklich begeistert hat: hier eintragen.</p>'}
     <p class="info" style="margin:10px 0 0">Du hast dieses Jahr noch <strong>${frei} von ${ORT_PRO_JAHR}</strong> Plätzen frei.</p>
-    <details class="rg-auf"><summary>So funktioniert's</summary><p class="info" style="margin:6px 0 0">Nur Orte, an die wir wieder hinfahren würden. Foto und Begründung sind Pflicht, höchstens ${ORT_PRO_JAHR} Orte pro Person und Jahr. Andere bestätigen mit «war auch dort». Ab ${ORT_FAVORIT_AB} Bestätigungen wird ein Ort Familien-Favorit.</p></details></div>`;
+    <details class="rg-auf"><summary>So funktioniert's</summary><p class="info" style="margin:6px 0 0">Nur Orte, an die wir wieder hinfahren würden. Foto und Begründung sind Pflicht, höchstens ${ORT_PRO_JAHR} Orte pro Person und Jahr. Andere bestätigen mit «war auch dort». Ab ${ORT_FAVORIT_AB} Bestätigungen wird ein Ort Familien-Favorit.</p></details></details>`;
 }
 function bindNotfallOrte() {
   const e = document.getElementById('nf_edit'); if (e) e.onclick = notfallForm;
@@ -2231,7 +2238,8 @@ function bindNotfallOrte() {
   app.querySelectorAll('[data-platz]').forEach((b) => b.onclick = () => platzDetail(b.dataset.platz));
   const pn = document.getElementById('pl_neu'); if (pn) pn.onclick = () => platzForm();
   app.querySelectorAll('.pl-reg').forEach((d) => d.ontoggle = () => { try { const r = JSON.parse(localStorage.getItem('womo-pl-reg') || '{}'); r[d.dataset.reg] = d.open; localStorage.setItem('womo-pl-reg', JSON.stringify(r)); } catch {} });
-  const pa = document.getElementById('pl_auf'); if (pa) pa.ontoggle = () => { try { localStorage.setItem('womo-pl-auf', pa.open ? '1' : '0'); } catch {} };
+  const px = document.getElementById('plx_neu'); if (px) px.onclick = () => platzForm(undefined, 'Italien');
+  app.querySelectorAll('[data-merk]').forEach((d) => d.ontoggle = () => { try { localStorage.setItem(d.dataset.merk, d.open ? '1' : '0'); } catch {} });
   bindNeu();
 }
 function ortForm(id) {
