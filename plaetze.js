@@ -148,4 +148,11 @@ export const PLAETZE = [
     hinweis: 'Plätze 5,5–13 m, meist rückwärts. Strom DKK 6.50/kWh, Dusche DKK 10/4 Min. Karte nötig, Depot DKK 100/Tag. Hunde DKK 15, an der Leine. Anreise ab 12, Abreise bis 12 Uhr. Ruhe ab 22 Uhr.',
     link: 'https://www.oasen-roemoe.dk/de', foto: 'platz-roemoe.jpg', lat: 55.0938, lon: 8.5413,
   },
+  {
+    id: 'mefjord', titel: 'Camp Mefjord (Camp 2)', ort: 'Mefjordvær (Insel Senja)', land: 'Norwegen', region: 'Ausland', art: 'Campingplatz',
+    text: 'Zwischen Meer und Bergen auf Senja, Mitternachtssonne. Wanderwege laut Gästen gleich beim Platz. Veloverleih und Kajak bei Camp 1. Grosse Küche und Aufenthaltsraum. Restaurant im Dorf laut Gästen.',
+    preis: '2027 noch offen. Richtwert laut Gästen: NOK 440 pro Nacht mit Strom', preisStand: '2026-11-28', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Camp 2 im Aufbau: Entsorgung und Sauna laut Platz noch nicht fertig (Entsorgung bei Camp 1). Strom an 8 Plätzen. Kein Laden im Dorf. Check-in rund um die Uhr. Storno gratis bis 24 Std. vorher.',
+    link: 'https://campmefjord.no/en/camp-2/', foto: 'platz-mefjord.jpg', lat: 69.5219, lon: 17.4352,
+  },
 ];
