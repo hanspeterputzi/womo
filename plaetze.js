@@ -183,4 +183,11 @@ export const PLAETZE = [
     hinweis: 'Preise bis 1.11.2027, Winter teurer. Kurtaxe EUR 0.60 p. P. Laut Gästen enge Zufahrt, Plätze eher klein, Abwasserstelle schlecht markiert, Reservation teils nicht möglich. 1 Hund gratis. +33450531584',
     link: 'https://www.les2glaciers.com/index-en.html', foto: 'platz-2glaciers.jpg', lat: 45.9015, lon: 6.8375,
   },
+  {
+    id: 'falsterbo', titel: 'First Camp Falsterbo (Falsterbo Resort)', ort: 'Falsterbo (Skåne)', land: 'Schweden', region: 'Ausland', art: 'Campingplatz',
+    text: 'Wenige hundert Meter vom Meer mit weissem Sandstrand. Radweg Sydkustleden und Wanderwege (Skåneleden, Östersjöleden) führen über den Platz. Bistro am Platz in der Hochsaison. Skanör ca. 2 km, Veloverleih.',
+    preis: '2027: SEK 345 (8.6.) bzw. 555 (21.7.) pro Nacht, 2 Personen, mit Strom', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Neu bei First Camp, Regeln können ändern. 11.–18.7. keine Anreise buchbar. Stellplatz nicht immer offen (März, Okt.). Plätze schmal, kein Vorzelt. Dusche kostet. Buchen ab 18. +46406024020',
+    link: 'https://falsterboresort.se/de/', foto: 'platz-falsterbo.jpg', lat: 55.3983, lon: 12.8633,
+  },
 ];
