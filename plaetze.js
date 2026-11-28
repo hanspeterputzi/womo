@@ -176,4 +176,11 @@ export const PLAETZE = [
     hinweis: 'Laut Platz ganzjährig offen. 6 x 9 m, rückwärts. Dusche kostet. Nur Karte/Swish. Buchen ab 18, Mittsommer ab 23 und Do–So. Storno-Geld nur mit Versicherung. Hunde an der Leine.',
     link: 'https://tobisvikscamping.se/de/', foto: 'platz-tobisvik.jpg', lat: 55.5695, lon: 14.3373,
   },
+  {
+    id: '2glaciers', titel: 'Camping Les 2 Glaciers', ort: 'Les Bossons (Chamonix)', land: 'Frankreich', region: 'Ausland', art: 'Campingplatz',
+    text: 'Unter den Gletschern mit Blick aufs Mont-Blanc-Massiv. Veloweg nach Chamonix (4,5 km), Spazierweg an der Arve. Badesee 16 km. Restaurant am Platz, laut Restaurant-Seite nur 15.6.–10.9. und in Winterferien. Gästekarte mit Gratis-Zug.',
+    preis: '2027: EUR 28.50 (Mai/Juni, September) bzw. 30 (Juli/August) pro Nacht, 2 Personen, Strom 6 A, plus Kurtaxe', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Preise bis 1.11.2027, Winter teurer. Kurtaxe EUR 0.60 p. P. Laut Gästen enge Zufahrt, Plätze eher klein, Abwasserstelle schlecht markiert, Reservation teils nicht möglich. 1 Hund gratis. +33450531584',
+    link: 'https://www.les2glaciers.com/index-en.html', foto: 'platz-2glaciers.jpg', lat: 45.9015, lon: 6.8375,
+  },
 ];
