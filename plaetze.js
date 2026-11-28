@@ -95,4 +95,11 @@ export const PLAETZE = [
     hinweis: 'Preise und Saison 2027 vor dem Buchen anfragen. Strom je nach Angabe inbegriffen oder EUR 3/Tag. Abreise bis 11 Uhr. Chemie-WC-Entsorgung. Hunde mit Bedingungen.',
     link: 'https://www.campingilrospo.it/', foto: 'platz-il-rospo.jpg', lat: 44.2323, lon: 9.4974,
   },
+  {
+    id: 'silbersee', titel: 'Wohnmobilpark Silbersee', ort: 'Frielendorf (Hessen)', land: 'Deutschland', region: 'Ausland', art: 'Stellplatz',
+    text: 'Am Badesee mit Sandstrand und Liegewiese (Eintritt frei). Radweg R14, Seerosenweg und Naturlehrpfad am See. Restaurants zu Fuss: Bistro im Wellnessparadies, SilberseeAlm (24 Std. vorher anmelden), Imbiss Silbersee-Bob.',
+    preis: '2027 noch offen. Richtwert: EUR 16 pro Nacht (inkl. Kurbeitrag, Wasser, Entsorgung), Strom EUR 3', preisStand: '2026-11-28', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Laut Platz ganzjährig offen, ab 1 Nacht, 40 Plätze. Reservation nur ab 10 Tagen Aufenthalt. Nur Wohnmobile mit eigenem WC. Strom 6 A inkl. 4 kWh. Dusche EUR 1.50, WC EUR 0.50. Gastro-Zeiten prüfen.',
+    link: 'https://www.wohnmobilpark-silbersee.de/', foto: 'platz-silbersee.jpg', lat: 50.9842, lon: 9.3478,
+  },
 ];
