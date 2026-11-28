@@ -198,4 +198,12 @@ export const PLAETZE = [
     hinweis: 'Winter 2026/27 ab 4.12. (Platzseite: 6.12.), Reservation per E-Mail. Strom 3 A. Max. 7,5 m. Camper-Service. Kurtaxe EUR 2 p. P., max. 5 Nächte. Abreise bis 12 Uhr. +39 0436 5063',
     link: 'https://www.campingrocchetta.it/de/', foto: 'platz-rocchetta.jpg', lat: 46.5234, lon: 12.1335,
   },
+  {
+    id: 'drewoldke', titel: 'Campingplatz Drewoldke', ort: 'Altenkirchen (Rügen)', land: 'Deutschland', region: 'Ausland', art: 'Campingplatz',
+    warnung: '26.6.–4.9.2027 mindestens 5 Nächte buchbar.',
+    text: 'Direkt am Ostsee-Naturstrand, Plätze ohne Parzellen zwischen Kiefern und hinter der Düne. Radtouren zum Kap Arkona, Strand- und Wanderwege ab Platz. Kein eigenes Restaurant, laut Portalen Imbiss; Restaurants ca. 2 km. Laden am Platz.',
+    preis: '2027: EUR 37.80 (8.–13.6.) bzw. 46.20 (20.–25.7.) pro Nacht, über 5 m, 2 Erwachsene, Strom, ohne Kurtaxe', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Storno bis 14 Tage vorher EUR 30, danach voller Preis. 25 % Anzahlung. Ab 12 Uhr, Abreise bis 12 Uhr. Kurtaxe extra. Dusche kostet pro Minute. Gäste melden Seegras am Strand. +493839112965',
+    link: 'https://www.camping-auf-ruegen.de/', foto: 'platz-drewoldke.jpg', lat: 54.6339, lon: 13.3744,
+  },
 ];
