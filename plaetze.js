@@ -141,4 +141,11 @@ export const PLAETZE = [
     hinweis: 'Öffnung 2027 beim Platz fragen (Angaben verschieden). Bei Grenen Baden streng verboten (Strömung). WC-Kassette bei der Rezeption, Grauwasser vorher klären. Im Sommer früh buchen.',
     link: 'https://firstcamp.de/reiseziele/grenen-strand-skagen', foto: 'platz-grenen.jpg', lat: 57.7314, lon: 10.6218,
   },
+  {
+    id: 'oasen-roemoe', titel: 'Oasen Rømø', ort: 'Havneby (Insel Rømø)', land: 'Dänemark', region: 'Ausland', art: 'Stellplatz',
+    text: 'Nur für Wohnmobile, Plätze teils mit Blick auf zwei Teiche. Sønderstrand ca. 2,5 km, Asphalt-Veloweg Havneby–Sønderstrand. Spazierwege laut Gästen. Restaurants in Havneby (1,5 km), Bäckerei nah. Sauna.',
+    preis: '2027: DKK 220 (Mai/Juli) bzw. 185 (Oktober), 2 Personen, plus DKK 25 pro Buchung, ohne Strom', preisStand: '2026-11-28', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Plätze 5,5–13 m, meist rückwärts. Strom DKK 6.50/kWh, Dusche DKK 10/4 Min. Karte nötig, Depot DKK 100/Tag. Hunde DKK 15, an der Leine. Anreise ab 12, Abreise bis 12 Uhr. Ruhe ab 22 Uhr.',
+    link: 'https://www.oasen-roemoe.dk/de', foto: 'platz-roemoe.jpg', lat: 55.0938, lon: 8.5413,
+  },
 ];
