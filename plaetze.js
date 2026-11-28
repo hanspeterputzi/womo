@@ -162,4 +162,11 @@ export const PLAETZE = [
     hinweis: 'Strandcamping 30.4.–30.9., im Juli mind. 2 Nächte (Stichprobe). Plätze ca. 10 x 10 m. Dusche SEK 5/2 Min. Fähre Fårösund–Fårö gratis, 6 Min., im Sommer Wartezeit. Mittsommer ab 25 Jahren.',
     link: 'https://www.sudersand.se/de', foto: 'platz-sudersand.jpg', lat: 57.9526, lon: 19.2433,
   },
+  {
+    id: 'aigle', titel: 'Camping de l’Aigle (Campasun)', ort: 'Aiguines (Gorges du Verdon)', land: 'Frankreich', region: 'Ausland', art: 'Campingplatz',
+    text: 'Hoch über dem Lac de Sainte-Croix, Terrassenplätze mit Seeblick (See ca. 7 km). Wanderweg Grand Margès (GR99) gegenüber der Einfahrt, kein eigener Veloweg bekannt. Restaurant mit Seeblick am Platz. Dorf zu Fuss.',
+    preis: '2027: ab EUR 31 (15.–17.6.) bzw. 42 (13.–15.7.) pro Nacht, Stellplatz mit Strom, bei 2 Nächten', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 23.4.–20.9.2027. Min. 2 Nächte (Hochsaison laut FAQ 1 Woche). Länge beim Buchen nennen. 80 m², laut Gästen teils schräg. Strom 6 A. Rückzahlung nur mit Versicherung. +33494842375',
+    link: 'https://www.campasun.eu/aigle/le-camping', foto: 'platz-aigle.jpg', lat: 43.7772, lon: 6.2456,
+  },
 ];
