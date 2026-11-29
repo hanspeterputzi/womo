@@ -347,4 +347,12 @@ export const PLAETZE = [
     hinweis: 'Preise 2027 bis 7.11. Anreise 14.30–18 Uhr (später anrufen), Abreise bis 12 Uhr. 16 A, Ver-/Entsorgung, Gratisbus mit Gästekarte. Storno gratis bis 1 Tag vorher. Bis 3 Hunde. +498825170',
     link: 'https://www.camping-tennsee.de/wohnmobilstellplatz-bayern/', foto: 'platz-tennsee.jpg', lat: 47.4897, lon: 11.2547,
   },
+  {
+    id: 'sexten', titel: 'Caravan Park Sexten (Stellplatz)', ort: 'Sexten-Moos (Dolomiten, Südtirol)', land: 'Italien', region: 'Ausland', art: 'Stellplatz',
+    warnung: 'Stellplatz vor der Schranke: höchstens 3 Nächte, keine Reservation.',
+    text: 'Bergplatz auf 1500 m im Wald unter den Sextner Dolomiten, mit Bach (kein See). Radweg Sexten–Innichen (leicht, teils Kies). Wanderwege ab Platz, Spazieren im nahen Fischleintal. Fünf Restaurants im Resort (Zeiten 2027 offen). Wellness gegen Aufpreis.',
+    preis: '2027: EUR 37–55 pro Nacht je nach Datum (14. Juni 44, 2. August 53), alle Personen; dazu EUR 3 Kurtaxe ab 14', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Ankunft rund um die Uhr, Abreise bis 12 Uhr. Strom 4 A, Ver-/Entsorgung am Eingang, WC/Dusche gegenüber. Keine Markise, nichts draussen. Hunde erlaubt. +390474710444',
+    link: 'https://www.caravanparksexten.it/de/camping/reisemobilstellplatz.html', foto: 'platz-sexten.jpg', lat: 46.6678, lon: 12.3991,
+  },
 ];
