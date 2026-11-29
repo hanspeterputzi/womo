@@ -229,4 +229,12 @@ export const PLAETZE = [
     hinweis: 'Offen 15.5.–3.10.2027. Strom nur auf etwa der Hälfte, Verlängerungskabel mitnehmen. Camper-Service. Kurtaxe EUR 1 p. Erw. Zufahrt eng und kurvig. Anreise nur mit Fähre. +33495704315',
     link: 'https://www.camping-rondinara.com/en', foto: 'platz-rondinara.jpg', lat: 41.4734, lon: 9.2607,
   },
+  {
+    id: 'walchensee', titel: 'Camping Walchensee', ort: 'Walchensee (Oberbayern)', land: 'Deutschland', region: 'Ausland', art: 'Campingplatz',
+    warnung: '2027 komplett belegt: 14.–30.5., 20.–27.6. und 3.7.–28.8. Mindestens 7 Nächte (30.4.–15.5.: 5 Nächte).',
+    text: 'Direkt am Ufer des Walchensees mit Bergblick, viele Plätze in der ersten Reihe. Radtouren um den See und nach Mittenwald, Spazierwege auf der autofreien Halbinsel Zwergern ab Platz. Café am Platz, keine warme Küche (Foodtrucks 1x pro Woche), Gasthäuser ab 800 m.',
+    preis: '2027 (vorläufig): EUR 49.20 bzw. 51.20 (Seeplatz) pro Nacht, 2 Erwachsene, inkl. Kurtaxe, plus Strom EUR 1/kWh', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 30.4.–3.10.2027. Kurze Lücken nur wenige Wochen vorher. Anfragen nicht 15.1.–10.3. Dusche EUR 1/5 Min. Anreise 15–18 Uhr. Von Mittenwald her enge Abzweigung: im Ort wenden.',
+    link: 'https://www.camping-walchensee.de/', foto: 'platz-walchensee.jpg', lat: 47.582, lon: 11.3092,
+  },
 ];
