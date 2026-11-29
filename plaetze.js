@@ -237,4 +237,12 @@ export const PLAETZE = [
     hinweis: 'Offen 30.4.–3.10.2027. Kurze Lücken nur wenige Wochen vorher. Keine Anfragen 1.1.–10.3. Dusche EUR 1/5 Min. Anreise 15–18 Uhr. Von Mittenwald her enge Abzweigung: im Ort wenden.',
     link: 'https://www.camping-walchensee.de/', foto: 'platz-walchensee.jpg', lat: 47.582, lon: 11.3092,
   },
+  {
+    id: 'belt', titel: 'Belt-Camping-Fehmarn', ort: 'Altenteil (Fehmarn)', land: 'Deutschland', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Keine Ein- und Ausfahrt 13–15 und 22–7 Uhr. Bis Ende Juni 2027 Umleitung bei der Anfahrt.',
+    text: 'Naturstrand an der Ostsee ca. 50 m, nur ein kleiner Deich dazwischen, Plätze mit Meerblick. Veloverleih am Platz. Wanderrunde 11 km ab Westermarkelsdorf über Altenteil zum Leuchtturm. Restaurant «Belt-Pizzeria bei Rafaello» mit Terrasse, Kiosk.',
+    preis: '2027: EUR 34.50–54.50 pro Nacht je nach Platz und Saison, 2 Erwachsene, Strom, ohne Kurtaxe', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 22.3.–17.10.2027. Dusche gratis. Entsorgung. Kurtaxe EUR 1.60–2.60 ab 18. Anreise ab 15, Abreise bis 11 Uhr. Am Deich kein Vorzelt. 30 % Anzahlung. +494372391',
+    link: 'https://www.belt-camping-fehmarn.de/', foto: 'platz-belt.jpg', lat: 54.5288, lon: 11.0936,
+  },
 ];
