@@ -268,4 +268,12 @@ export const PLAETZE = [
     hinweis: 'Saisondaten 2027 offen. Max. 8 m. Brücke zum oberen Teil schmal. Entsorgung, Grauwasser laut Gästen schwer erreichbar. Duschen gratis. Hunde ok. +34619222558',
     link: 'https://campingelcarespicosdeeuropa.com/en/', foto: 'platz-el-cares.jpg', lat: 43.1282, lon: -4.8826,
   },
+  {
+    id: 'la-viorna', titel: 'Camping La Viorna', ort: 'Potes (Picos de Europa)', land: 'Spanien', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Plätze auf Terrassen, teils schräg (Keile mitnehmen), manche eng. Online 2027: 1 Nacht nicht buchbar (2 Stichproben).',
+    text: 'In den Bergen mit Blick auf die Picos de Europa. Wanderwege nahe am Platz, Velorouten ab Platz. Potes mit Uferweg am Fluss ca. 1–1,5 km, Rückweg steil. Bar-Restaurant und Laden täglich ab 8 Uhr, zwei Pools.',
+    preis: '2027: EUR 33.50, Hochsaison ab 15.7. 37.20 pro Nacht, Wohnmobil, 2 Erwachsene, Strom', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 22.3.–15.10.2027. Früh buchen. Parzellen ca. 70 m². Strom 6 A, Kabelrolle mitnehmen. Entsorgung. Duschen gratis laut Campingführern. Hunde an der Leine. +34942732021',
+    link: 'https://campinglaviorna.com/fr/', foto: 'platz-la-viorna.jpg', lat: 43.1544, lon: -4.6432,
+  },
 ];
