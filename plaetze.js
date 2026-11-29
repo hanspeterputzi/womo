@@ -221,4 +221,12 @@ export const PLAETZE = [
     hinweis: 'Offen 26.3.–7.11.2027. 80 m², 16 A. Camper-Service. Kurtaxe EUR 0.86 ab 18. 30 % Anzahlung, Rückzahlung nur mit Versicherung. Abreise bis 12 Uhr. Hund kostet. +33490978599',
     link: 'https://www.camping-leclos.fr/', foto: 'platz-clos-du-rhone.jpg', lat: 43.4489, lon: 4.4017,
   },
+  {
+    id: 'rondinara', titel: 'Camping La Rondinara', ort: 'Bonifacio (Korsika)', land: 'Frankreich', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Stellplätze nicht reservierbar. Juli/August Ankunft 10–12 Uhr empfohlen.',
+    text: 'Sandstrand der Bucht von Rondinara ca. 500 m, 10 Minuten zu Fuss durch die Macchia. Wanderwege ab Strand, etwa zur Ruine des Genueserturms. Restaurant «L’Ornellara» am Platz jeden Abend, Strandrestaurant «Chez Ange». Laden mit Brot, Pool.',
+    preis: '2027: EUR 29–41.65 pro Nacht je nach Saison, Camper, 2 Erwachsene, Strom, ohne Kurtaxe', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 15.5.–3.10.2027. Strom nur auf etwa der Hälfte, Verlängerungskabel mitnehmen. Camper-Service. Kurtaxe EUR 1 p. Erw. Zufahrt eng und kurvig. Anreise nur mit Fähre. +33495704315',
+    link: 'https://www.camping-rondinara.com/en', foto: 'platz-rondinara.jpg', lat: 41.4734, lon: 9.2607,
+  },
 ];
