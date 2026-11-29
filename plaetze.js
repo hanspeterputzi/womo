@@ -324,4 +324,11 @@ export const PLAETZE = [
     hinweis: 'Offen 19.3.–24.10.2027. Anreise ab 12.30, Abreise bis 12 Uhr. Poller: Code aus Bestätigung. Dusche extra. Kassette leeren, Frischwasser. Hunde an der Leine. info@campingcopenhagen.dk',
     link: 'https://campingcopenhagen.dk/camping-de', foto: 'platz-charlottenlund.jpg', lat: 55.7445, lon: 12.5849,
   },
+  {
+    id: 'ar-kleguer', titel: 'Camping Ar Kleguer', ort: 'Saint-Pol-de-Léon (Bretagne)', land: 'Frankreich', region: 'Ausland', art: 'Campingplatz',
+    text: 'Direkt am Meer an der Bucht von Morlaix, mit eigener kleiner Bucht und Stränden (je nach Ebbe und Flut). Küstenweg GR34 ab Platz, Radweg (EuroVelo) 1,5 km, Veloverleih. Bar, Imbiss Juli/August, drei Restaurants in der Nähe. Hallenbad.',
+    preis: 'Preise 2027 offen. Richtwert EUR 23 bis 30.20 pro Nacht, Wohnmobil, 2 Erwachsene, mit Strom', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 17.4.–19.9.2027, Buchen ab Dez. 2026. 10 A, Ver-/Entsorgung. Anreise ab 14, Abreise bis 12 Uhr. Kurtaxe extra. Hunde an der Leine. +33298691881',
+    link: 'https://www.camping-ar-kleguer.com/de/', foto: 'platz-ar-kleguer.jpg', lat: 48.6916, lon: -3.967,
+  },
 ];
