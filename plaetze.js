@@ -253,4 +253,11 @@ export const PLAETZE = [
     hinweis: 'Laut Platz ganzjährig offen. Check-in-Automat. Dusche NOK 15 für 5 Min. Entsorgung für Wohnmobile, WLAN gratis. +47 478 43 219',
     link: 'https://www.midnattsolcamping.com/de', foto: 'platz-midnattsol.jpg', lat: 69.2759, lon: 15.966,
   },
+  {
+    id: 'hallmare', titel: 'Hallmare Havsbad', ort: 'Loftahammar (Småland)', land: 'Schweden', region: 'Ausland', art: 'Campingplatz',
+    text: 'Am Meer in den Schären, flacher Sandstrand, viele Plätze mit Meersicht. Veloverleih, Velorunde 26,6 km ab Loftahammar. Wandern im Reservat Vindåsen/Hulöhamn (3,9 km) bei Loftahammar. Grill mit kleinen Gerichten und Minilädeli am Platz.',
+    preis: 'Richtwert SEK 350–410 pro Nacht je nach Saison, Wohnmobil mit Strom. Preis 2027 nicht veröffentlicht', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Saison 2027 noch offen. Anfrage per Formular oder Telefon. Tageswechsel 12 Uhr. Warmwasser inklusive. Entsorgung laut Campingführern. Laut Gästen viele Dauercamper. Hunde ok. +4649361362',
+    link: 'https://hallmarehavsbad.se/', foto: 'platz-hallmare.jpg', lat: 57.8742, lon: 16.7486,
+  },
 ];
