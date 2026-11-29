@@ -300,4 +300,12 @@ export const PLAETZE = [
     hinweis: 'Nur mit Fähre ab Den Helder. Wohnmobilplätze befestigt, 16 A, ganzjährig buchbar. Ver-/Entsorgung. Kurtaxe extra. Warmwasser gratis. Hunde ok. +31222390112',
     link: 'https://www.texelcampings.de/loodsmansduin', foto: 'platz-loodsmansduin.jpg', lat: 53.0216, lon: 4.7407,
   },
+  {
+    id: 'plitvice', titel: 'Camping Plitvice', ort: 'Smoljanac (Plitvicer Seen)', land: 'Kroatien', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Standardtarif laut Buchungssystem ab 2 Nächten. Frühbucher 15 % günstiger, aber ohne Rückerstattung.',
+    text: 'Plitvicer Seen mit Holzstegen: Eingang 1 in 3 km (Transport vom Platz, kostenpflichtig). Am Platz kein See oder Fluss, Spazierwege ab Platz nicht beschrieben. Velotouren ca. 5 km entfernt. Restaurant täglich 7–23 Uhr, Pool, Poolbar Juni–September.',
+    preis: '2027: Standard-Platz EUR 59 (14. Juni), 75 (2. August) pro Nacht, 2 Personen, Strom', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Ganzjährig offen. Standard bis 7 m, 16 A. Länge und Fahrzeugtyp beim Buchen angeben. Entsorgung. Anreise 15–22, Abreise bis 11 Uhr. Hund EUR 5. +38553652484',
+    link: 'https://campingplitvice.hr/', foto: 'platz-plitvice.jpg', lat: 44.9339, lon: 15.6302,
+  },
 ];
