@@ -316,4 +316,12 @@ export const PLAETZE = [
     hinweis: 'Online buchbar. Anreise ab 14, Abreise bis 12 Uhr. Eigene Feuerstelle. Für Wandern und Velo Glaskogen-Karte nötig. Hunde ok, nicht an den Badestrand. +4657044070',
     link: 'https://www.glaskogen.se/en/', foto: 'platz-glaskogen.jpg', lat: 59.5073, lon: 12.3711,
   },
+  {
+    id: 'charlottenlund', titel: 'Charlottenlund Fort Camping', ort: 'Charlottenlund bei Kopenhagen', land: 'Dänemark', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Oft ausgebucht, nur mit Online-Reservation. Platz bis 5,5 m knapp (Pössl 5,41 m): mit Veloträger bis 7,5 m buchen.',
+    text: 'In alter Festung mit Wassergraben, direkt am Øresund mit Baden. Veloweg: 7 km ins Zentrum von Kopenhagen. Spazieren im Schlosswald gegenüber. Restaurant beim Platz (Zeiten 2027 offen). Bus 50 m, S-Bahn 20 Min. zu Fuss.',
+    preis: '2027: DKK 350 (14. Juni), 370 (2. August) pro Nacht, Platz bis 5,5 m, 2 Erwachsene, Strom extra', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 19.3.–24.10.2027. Anreise ab 12.30, Abreise bis 12 Uhr. Poller: Code aus Bestätigung. Dusche extra. Kassette leeren, Frischwasser. Hunde an der Leine. info@campingcopenhagen.dk',
+    link: 'https://campingcopenhagen.dk/camping-de', foto: 'platz-charlottenlund.jpg', lat: 55.7445, lon: 12.5849,
+  },
 ];
