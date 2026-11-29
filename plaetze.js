@@ -206,4 +206,11 @@ export const PLAETZE = [
     hinweis: 'Storno bis 14 Tage vorher EUR 30, danach voller Preis. 25 % Anzahlung. Ab 12 Uhr, Abreise bis 12 Uhr. Kurtaxe extra. Dusche kostet pro Minute. Gäste melden Seegras am Strand. +493839112965',
     link: 'https://www.camping-auf-ruegen.de/', foto: 'platz-drewoldke.jpg', lat: 54.6339, lon: 13.3744,
   },
+  {
+    id: 'pain-de-sucre', titel: 'Camping Le Pain de Sucre', ort: 'Gavarnie (Pyrenäen)', land: 'Frankreich', region: 'Ausland', art: 'Campingplatz',
+    text: 'Am Fluss Gave de Pau auf 1200 m mit Blick zum Cirque de Gavarnie. Wanderwege ab Platz, Dorf 3 km. Velo- und Biketouren in den Bergen. Im Sommer Bar mit Pizza und Terrasse, morgens frisches Brot.',
+    preis: '2027: EUR 25.58 (11.–13.6.) bzw. 36.08 (6.–8.8.) pro Nacht, 2 Personen, Strom 10 A', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: '2027 buchbar Januar–März und Mai–September. Strom 2, 6 oder 10 A wählbar. Ebene Wiese, 80–100 m². Camper-Service. Hunde erlaubt. Kurtaxe unklar. +33562924755',
+    link: 'https://www.camping-gavarnie.com/en', foto: 'platz-pain-de-sucre.jpg', lat: 42.7603, lon: 0.0016,
+  },
 ];
