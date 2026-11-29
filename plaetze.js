@@ -308,4 +308,12 @@ export const PLAETZE = [
     hinweis: 'Ganzjährig offen. Standard bis 7 m, 16 A. Länge und Fahrzeugtyp beim Buchen angeben. Entsorgung. Anreise 15–22, Abreise bis 11 Uhr. Hund EUR 5. +38553652484',
     link: 'https://campingplitvice.hr/', foto: 'platz-plitvice.jpg', lat: 44.9339, lon: 15.6302,
   },
+  {
+    id: 'glaskogen', titel: 'Glaskogens Camping', ort: 'Lenungshammar (Värmland)', land: 'Schweden', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Entsorgung fürs Wohnmobil unklar (Angaben widersprechen sich): vorher beim Platz fragen.',
+    text: 'Im Naturreservat Glaskogen am See, Stellplätze am Wasser oder im Wald. Velotouren ab 18 km (Kies und Asphalt), 300 km markierte Wanderwege. Café Carl in der Nähe (Zeiten 2027 offen). Kanuverleih, Sauna, Laden.',
+    preis: '2027: Waldplatz SEK 320 (12. Mai), 420 (14. Juli); Seeplatz 360 bzw. 440 pro Nacht, mit Strom', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Online buchbar. Anreise ab 14, Abreise bis 12 Uhr. Eigene Feuerstelle. Für Wandern und Velo Glaskogen-Karte nötig. Hunde ok, nicht an den Badestrand. +4657044070',
+    link: 'https://www.glaskogen.se/en/', foto: 'platz-glaskogen.jpg', lat: 59.5073, lon: 12.3711,
+  },
 ];
