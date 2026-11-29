@@ -276,4 +276,12 @@ export const PLAETZE = [
     hinweis: 'Offen 22.3.–15.10.2027. Früh buchen. Parzellen ca. 70 m². Strom 6 A, Kabelrolle mitnehmen. Entsorgung. Duschen gratis laut Campingführern. Hunde an der Leine. +34942732021',
     link: 'https://campinglaviorna.com/fr/', foto: 'platz-la-viorna.jpg', lat: 43.1544, lon: -4.6432,
   },
+  {
+    id: 'bujaruelo', titel: 'Camping Valle de Bujaruelo', ort: 'Torla-Ordesa (Pyrenäen)', land: 'Spanien', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Enge Waldpiste (letzte 3 km), Gäste raten über 6 m ab. Reservation erst ab 3 Nächten (Juni) bzw. 5 (Juli/Aug.), kürzer nur ohne.',
+    text: 'In den Bergen auf 1240 m beim Nationalpark Ordesa, am Fluss Ara mit Baden. Wanderwege ab Platz, zu Fuss 45 Min. zur Brücke von Bujaruelo (GR-11). Markierte Mountainbike-Wege. Restaurant (nur Abendessen), Bar mit Terrasse, Laden.',
+    preis: '2027: EUR 28.90, Juli/August 33.40 pro Nacht, Camper unter 6 m, 2 Erwachsene, Strom', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 15.5.–12.10.2027. Einfahrt 7–23 Uhr. Ver- und Entsorgung für Camper gratis. Warmwasser den ganzen Tag. Hunde an der Leine. Kaum Internet. +34974486348',
+    link: 'https://campingvalledebujaruelo.com/camping', foto: 'platz-bujaruelo.jpg', lat: 42.6775, lon: -0.1237,
+  },
 ];
