@@ -284,4 +284,12 @@ export const PLAETZE = [
     hinweis: 'Offen 15.5.–12.10.2027. Einfahrt 7–23 Uhr. Ver- und Entsorgung für Camper gratis. Warmwasser den ganzen Tag. Hunde an der Leine. Kaum Internet. +34974486348',
     link: 'https://campingvalledebujaruelo.com/camping', foto: 'platz-bujaruelo.jpg', lat: 42.6775, lon: -0.1237,
   },
+  {
+    id: 'natterersee', titel: 'Ferienparadies Natterer See', ort: 'Natters bei Innsbruck (Tirol)', land: 'Österreich', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Standard-Platz nur bis 6 m (Pössl 5,41 m, mit Veloträger knapp). Komfort/Luxus in der Hauptsaison mind. 5 Nächte. Storno ab 89 Tagen vor Ankunft 50 %.',
+    text: 'Plätze am eigenen Badesee im Wald, mit Bergblick. Wanderwege direkt ab Platz. E-Bike-Verleih, Innradweg ab Innsbruck (7 km). Seerestaurant Ostern bis Anfang Oktober, Pizzeria meist Mai bis September.',
+    preis: '2027: Standard-Platz EUR 65, Ende Juli/August 88 pro Nacht, 2 Erwachsene, 5 kWh Strom inklusive', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Ganzjährig offen. Standard: Schuko 6 A (Adapter), weitere kWh EUR 1. Ab 2 Nächten Innsbruck Welcome Card (Bus). Entsorgung. Anreise ab 14, Abreise bis 11 Uhr, Zufahrt nachts zu. +43512546732',
+    link: 'https://www.natterersee.com/', foto: 'platz-natterersee.jpg', lat: 47.2372, lon: 11.3388,
+  },
 ];
