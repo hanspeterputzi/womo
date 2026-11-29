@@ -213,4 +213,12 @@ export const PLAETZE = [
     hinweis: '2027 buchbar Januar–März und Mai–September. Strom 2, 6 oder 10 A wählbar. Ebene Wiese, 80–100 m². Camper-Service. Hunde erlaubt. Kurtaxe unklar. +33562924755',
     link: 'https://www.camping-gavarnie.com/en', foto: 'platz-pain-de-sucre.jpg', lat: 42.7603, lon: 0.0016,
   },
+  {
+    id: 'clos-du-rhone', titel: 'Camping Le Clos du Rhône (Sunêlia)', ort: 'Saintes-Maries-de-la-Mer (Camargue)', land: 'Frankreich', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Mindestens 3 Nächte. Anreise 24.7.–18.8.2027: mindestens 7 Nächte.',
+    text: 'Direkt am Meer mit Strandzugang, mitten in der Camargue an Lagunen und Sumpfland. Rad- und Fussweg ins Dorf (1,5 km), Velotouren zum Leuchtturm La Gacholle. Restaurant «Le Camarguais» am Platz, mittags und abends. Pool.',
+    preis: '2027: EUR 37.40 (8.–11.6.) bzw. 42.80 (13.–20.7.) pro Nacht, bis 2 Personen, Strom, ohne Kurtaxe', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 26.3.–7.11.2027. 80 m², 16 A. Camper-Service. Kurtaxe EUR 0.86 ab 18. 30 % Anzahlung, Rückzahlung nur mit Versicherung. Abreise bis 12 Uhr. Hund kostet. +33490978599',
+    link: 'https://www.camping-leclos.fr/', foto: 'platz-clos-du-rhone.jpg', lat: 43.4489, lon: 4.4017,
+  },
 ];
