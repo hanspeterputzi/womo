@@ -260,4 +260,12 @@ export const PLAETZE = [
     hinweis: 'Saison 2027 noch offen. Anfrage per Formular oder Telefon. Tageswechsel 12 Uhr. Warmwasser inklusive. Entsorgung laut Campingführern. Laut Gästen viele Dauercamper. Hunde ok. +4649361362',
     link: 'https://hallmarehavsbad.se/', foto: 'platz-hallmare.jpg', lat: 57.8742, lon: 16.7486,
   },
+  {
+    id: 'el-cares', titel: 'Camping El Cares', ort: 'Santa Marina de Valdeón (Picos de Europa)', land: 'Spanien', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Zufahrt: letzter ca. 1 km eng, steil, Schlaglöcher. Dorfgasse laut Gast ab 2,80 m Höhe sehr eng: eine Strasse weiter fahren.',
+    text: 'In den Bergen im Nationalpark Picos de Europa, ein Fluss fliesst durch den Platz. Leichter Rundweg 3,1 km ab Eingang, weitere Wanderrouten. E-Bike-Verleih. Restaurant mit Bar «El Cares» am Platz.',
+    preis: '2027: EUR 33.50, Juli/August 42.20 pro Nacht, Fahrzeug über 5 m, 2 Personen, Strom', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Saisondaten 2027 offen. Max. 8 m. Brücke zum oberen Teil schmal. Entsorgung, Grauwasser laut Gästen schwer erreichbar. Duschen gratis. Hunde ok. +34619222558',
+    link: 'https://campingelcarespicosdeeuropa.com/en/', foto: 'platz-el-cares.jpg', lat: 43.1282, lon: -4.8826,
+  },
 ];
