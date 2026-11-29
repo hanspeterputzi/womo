@@ -339,4 +339,12 @@ export const PLAETZE = [
     hinweis: 'Offen 25.3.–24.10.2027. Strom 6 A. Wohnmobil bis 8 m. Ver-/Entsorgung. Anreise ab 14, Abreise bis 12 Uhr. Kurtaxe extra. Buchungsgebühr EUR 25 vom 3.7. bis 28.8. Hunde an der Leine. +31523251234',
     link: 'https://europe.huttopia.com/de/site/de-roos/', foto: 'platz-de-roos.jpg', lat: 52.5107, lon: 6.5153,
   },
+  {
+    id: 'tennsee', titel: 'Wohnmobilstellplatz Tennsee', ort: 'Krün bei Mittenwald (Oberbayern)', land: 'Deutschland', region: 'Ausland', art: 'Stellplatz',
+    warnung: 'Bundesstrasse hörbar (Gäste). Im Tennsee nicht baden, er kann austrocknen.',
+    text: 'Am kleinen Tennsee mit Blick auf Karwendel und Wetterstein; baden im Barmsee oder Grubsee. Radwege ohne grosse Steigungen nach Garmisch und an die Isar, Veloverleih. Spazierweg ab Platz über Barmsee nach Wallgau (ca. 2 Std.). Restaurant «beim Mini» am Platz, zurzeit Di/Mi Ruhetag (2027 offen).',
+    preis: '2027: EUR 23–39 pro Nacht je nach Saison, 2 Personen; dazu EUR 7.10 Kurtaxe und Umweltbeitrag, Strom EUR 0.90/kWh', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Preise 2027 bis 7.11. Anreise 14.30–18 Uhr (später anrufen), Abreise bis 12 Uhr. 16 A, Ver-/Entsorgung, Gratisbus mit Gästekarte. Storno gratis bis 1 Tag vorher. Bis 3 Hunde. +498825170',
+    link: 'https://www.camping-tennsee.de/wohnmobilstellplatz-bayern/', foto: 'platz-tennsee.jpg', lat: 47.4897, lon: 11.2547,
+  },
 ];
