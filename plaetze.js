@@ -245,4 +245,12 @@ export const PLAETZE = [
     hinweis: 'Offen 22.3.–17.10.2027. Dusche gratis. Entsorgung. Kurtaxe EUR 1.60–2.60 ab 18. Anreise ab 15, Abreise bis 11 Uhr. Am Deich kein Vorzelt. 30 % Anzahlung. +494372391',
     link: 'https://www.belt-camping-fehmarn.de/', foto: 'platz-belt.jpg', lat: 54.5288, lon: 11.0936,
   },
+  {
+    id: 'midnattsol', titel: 'Midnattsol Camping', ort: 'Bleik (Andøya)', land: 'Norwegen', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Stellplätze für Wohnmobile nicht reservierbar.',
+    text: 'Direkt am langen Sandstrand von Bleik, Meerblick und Mitternachtssonne. Spazieren ab Platz am Strand zu den Seen und zum Berg Måtind. E-Bike-Verleih, Velorunde um Andøya (gut 100 km). Bar in der Rezeption, kein Restaurant am Platz; Café und Pub zu Fuss.',
+    preis: 'Richtwert NOK 445 pro Nacht (Wohnmobil, 2 Erwachsene, Strom). Preis 2027 nicht veröffentlicht', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Laut Platz ganzjährig offen. Check-in-Automat. Dusche NOK 15 für 5 Min. Entsorgung für Wohnmobile, WLAN gratis. +47 478 43 219',
+    link: 'https://www.midnattsolcamping.com/de', foto: 'platz-midnattsol.jpg', lat: 69.2759, lon: 15.966,
+  },
 ];
