@@ -292,4 +292,12 @@ export const PLAETZE = [
     hinweis: 'Ganzjährig offen. Standard: Schuko 6 A (Adapter), weitere kWh EUR 1. Ab 2 Nächten Innsbruck Welcome Card (Bus). Entsorgung. Anreise ab 14, Abreise bis 11 Uhr, Zufahrt nachts zu. +43512546732',
     link: 'https://www.natterersee.com/', foto: 'platz-natterersee.jpg', lat: 47.2372, lon: 11.3388,
   },
+  {
+    id: 'loodsmansduin', titel: 'Camping Loodsmansduin', ort: 'Den Hoorn (Insel Texel)', land: 'Niederlande', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Hat auch ein separates FKK-Gelände (Naturisten) mit eigenen Wohnmobilplätzen. Beim Buchen den richtigen Bereich wählen.',
+    text: 'In den Dünen von Texel am Waldrand, Meer ca. 2,5 km. Spazierwege ab Platz in die Dünen, Radwege ab Den Hoorn (Inselnetz 170 km), Veloverleih. Imbiss mit Pizzeria und Café, Freibad Mitte Mai bis September (Badekleidung).',
+    preis: '2027: EUR 44.80 (14. Juni), 65.05 (2. August) pro Nacht, Wohnmobilplatz mit Strom, 2 Personen', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Nur mit Fähre ab Den Helder. Wohnmobilplätze befestigt, 16 A, ganzjährig buchbar. Ver-/Entsorgung. Kurtaxe extra. Warmwasser gratis. Hunde ok. +31222390112',
+    link: 'https://www.texelcampings.de/loodsmansduin', foto: 'platz-loodsmansduin.jpg', lat: 53.0216, lon: 4.7407,
+  },
 ];
