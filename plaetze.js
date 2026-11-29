@@ -331,4 +331,12 @@ export const PLAETZE = [
     hinweis: 'Offen 17.4.–19.9.2027, Buchen ab Dez. 2026. 10 A, Ver-/Entsorgung. Anreise ab 14, Abreise bis 12 Uhr. Kurtaxe extra. Hunde an der Leine. +33298691881',
     link: 'https://www.camping-ar-kleguer.com/de/', foto: 'platz-ar-kleguer.jpg', lat: 48.6916, lon: -3.967,
   },
+  {
+    id: 'de-roos', titel: 'Camping Huttopia De Roos', ort: 'Beerze bei Ommen', land: 'Niederlande', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Autofreier Platz: Womo bleibt stehen, Ausflüge zu Fuss oder mit Velo. Im Hochsommer mind. 3 Nächte (2.8.2027).',
+    text: 'Naturplatz (27 ha) direkt an der Vecht, mit Sandstrand, Badestegen und Stellplätzen am Ufer. Radwege im Vechttal, Veloverleih. Wanderwege, Binnendüne «Sahara von Ommen» 4 km. Café, Pizza vom Foodtruck und Bar mit Terrasse am Fluss (Zeiten 2027 offen).',
+    preis: '2027: ab EUR 24.70 (14. Juni), 43.90 (2. August) pro Nacht mit Strom, 2 Personen; am Flussufer 32.10 bzw. 53.90', preisStand: '2026-11-29', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 25.3.–24.10.2027. Strom 6 A. Wohnmobil bis 8 m. Ver-/Entsorgung. Anreise ab 14, Abreise bis 12 Uhr. Kurtaxe extra. Buchungsgebühr EUR 25 vom 3.7. bis 28.8. Hunde an der Leine. +31523251234',
+    link: 'https://europe.huttopia.com/de/site/de-roos/', foto: 'platz-de-roos.jpg', lat: 52.5107, lon: 6.5153,
+  },
 ];
