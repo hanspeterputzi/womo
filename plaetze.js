@@ -379,4 +379,11 @@ export const PLAETZE = [
     hinweis: 'Offen 18.3.–24.10.2027 (Preisliste). Strom 6 A, Camper-Service und WLAN inklusive. Kurtaxe EUR 1 pro Person und Tag (ab 12 Jahren). Ca. 400 Plätze, nur ein Teil reservierbar. Tel. +390586600196',
     link: 'https://www.esperidi.it/de/wohnmobil/', foto: 'platz-esperidi.jpg', lat: 43.2494, lon: 10.5257,
   },
+  {
+    id: 'acquadolce', titel: 'Camping Acqua Dolce', ort: 'Levanto (Cinque Terre, Ligurien)', land: 'Italien', region: 'Ausland', art: 'Campingplatz',
+    text: 'Kleiner grüner Platz mit Oliven, Reben und Zitronen mitten in Levanto, im Nationalpark Cinque Terre. Strand ca. 300 m, Ortskern 200 m, Wanderweg nach Monterosso 260 m, Bahnhof 10 Min. (Angaben Platz). Restaurant und Pizzeria am Platz.',
+    preis: '2027 nicht veröffentlicht (nur Offerte). Richtwert Dritte: ab ca. EUR 34.50 pro Nacht (Promobil, 2026)', preisStand: '2026-12-01', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 2027: nicht genannt. Zufahrt laut Dritten eng (7 m kam durch); Höhengrenze unbelegt: vor Buchung fragen. Hunde willkommen. +39 0187 808465',
+    link: 'https://www.campingacquadolce.com/it/piazzole', foto: 'platz-acquadolce.jpg', lat: 44.1667, lon: 9.6133,
+  },
 ];
