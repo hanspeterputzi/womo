@@ -363,4 +363,12 @@ export const PLAETZE = [
     hinweis: 'Offen 19.3.–2.11.2027. Parzelle 50–70 m², Strom am Gemeinschaftskasten. Kurtaxe extra. Reservation EUR 50. Hunde erlaubt (EUR 4–9 pro Tag). Keine Anhänger auf der Parzelle. +38551573150',
     link: 'https://cresanka.hr/de/camp-kovacine', foto: 'platz-kovacine.jpg', lat: 44.9630, lon: 14.3969,
   },
+  {
+    id: 'nevio', titel: 'Nevio Camping', ort: 'Orebić (Halbinsel Pelješac, Dalmatien)', land: 'Kroatien', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Keine kostenlose Stornierung: Vorauszahlung EUR 40–80 innerhalb 3 Tagen nach dem Angebot, bei früherer Abreise voll bezahlen. Buchung nur per Anfrage, Plätze A+/A/B/C (Grösse nicht veröffentlicht).',
+    text: 'Terrassenplatz mit Meerblick, eigener Kiesstrand mit klarem Wasser, Strandduschen, Strandbar. Restaurant mit Terrasse am Platz (Zeiten 2027 offen). Veloverleih und Wanderkarten an der Rezeption; Wanderwege ab Orebić (ab Platz nicht geprüft). Orebić ca. 1 km (Dritte). Pool.',
+    preis: '2027: Platz A EUR 32.90 (14. Juni), 46.35 (2. August) pro Nacht, 2 Erwachsene, Strom und Wasser', preisStand: '2026-12-01', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Preisliste 15.3.–15.11.2027 (Öffnung nicht genannt). Kurtaxe EUR 1.80 pro Person, Anmeldung EUR 2 pro Person, Hund ab 4.60. Ankunft ab 13, Abreise bis 11 Uhr. Gratis CamperClean. +385207131100',
+    link: 'https://www.nevio-camping.com/de/camping-de/', foto: 'platz-nevio.jpg', lat: 42.9813, lon: 17.1987,
+  },
 ];
