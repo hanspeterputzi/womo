@@ -355,4 +355,12 @@ export const PLAETZE = [
     hinweis: 'Ankunft rund um die Uhr, Abreise bis 12 Uhr. Strom 4 A, Ver-/Entsorgung am Eingang, WC/Dusche gegenüber. Keine Markise, nichts draussen. Hunde erlaubt. +390474710444',
     link: 'https://www.caravanparksexten.it/de/camping/reisemobilstellplatz.html', foto: 'platz-sexten.jpg', lat: 46.6678, lon: 12.3991,
   },
+  {
+    id: 'kovacine', titel: 'Camping Kovačine', ort: 'Cres (Insel Cres, Kvarner)', land: 'Kroatien', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Grosser Platz mit FKK-Bereich (ca. 150 von über 1000 Plätzen, eigener Strandteil). Beim Buchen den Textilbereich wählen. Platznummern werden nicht bestätigt, nur der Bereich (Farbe).',
+    text: 'Halbinsel mit Pinien und Olivenbäumen, umgeben von Meer und Kiesstränden. Das Städtchen Cres liegt etwa 1,5 km entfernt (zu Fuss ca. 15–20 Minuten, Angaben Dritter). Süsswasser-Pool, Poolbar, Restaurant und Geschäfte am Platz. ADAC Superplatz 2026.',
+    preis: '2027: EUR 27.10 (19.3.–5.5.), 42.40 (Juni), 60.90 (Juli), 68.30 (24.7.–20.8.) pro Nacht, 2 Erwachsene, Strom', preisStand: '2026-12-01', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 19.3.–2.11.2027. Parzelle 50–70 m², Strom am Gemeinschaftskasten. Kurtaxe extra. Reservation EUR 50. Hunde erlaubt (EUR 4–9 pro Tag). Keine Anhänger auf der Parzelle. +38551573150',
+    link: 'https://cresanka.hr/de/camp-kovacine', foto: 'platz-kovacine.jpg', lat: 44.9630, lon: 14.3969,
+  },
 ];
