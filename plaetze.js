@@ -371,4 +371,12 @@ export const PLAETZE = [
     hinweis: 'Preisliste 15.3.–15.11.2027 (Öffnung nicht genannt). Kurtaxe EUR 1.80 pro Person, Anmeldung EUR 2 pro Person, Hund ab 4.60. Ankunft ab 13, Abreise bis 11 Uhr. Gratis CamperClean. +385207131100',
     link: 'https://www.nevio-camping.com/de/camping-de/', foto: 'platz-nevio.jpg', lat: 42.9813, lon: 17.1987,
   },
+  {
+    id: 'esperidi', titel: 'Le Esperidi Camping Eco-Resort', ort: 'Marina di Bibbona (Etruskische Küste, Toskana)', land: 'Italien', region: 'Ausland', art: 'Campingplatz',
+    warnung: 'Hunde nur mit Erlaubnis der Direktion (EUR 6 pro Tag); nicht am Badesee, im Hochsommer nicht am Strand. Im Juni bis 15. Sept. gilt mindestens der Preis für 2 Erwachsene + Stellplatz.',
+    text: 'Pinienwald direkt am breiten Sandstrand (frei zugänglich) und ein künstlicher Badesee. Velowege im Grünen, Macchia della Magona mit 15 Mountainbike-Strecken; Strandspaziergang Richtung Bolgheri. Restaurant «Giglio di Mare» am Strand, Pizzeria, Grill mit Meerblick (Zeiten 2027 offen).',
+    preis: '2027: EUR 46.00 (14. Juni), 61.80 (2. August) pro Nacht, Wohnmobil + 2 Erwachsene, Strom (März/Okt. ab EUR 39.00)', preisStand: '2026-12-01', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 18.3.–24.10.2027 (Preisliste). Strom 6 A, Camper-Service und WLAN inklusive. Kurtaxe EUR 1 pro Person und Tag (ab 12 Jahren). Ca. 400 Plätze, nur ein Teil reservierbar. Tel. +390586600196',
+    link: 'https://www.esperidi.it/de/wohnmobil/', foto: 'platz-esperidi.jpg', lat: 43.2494, lon: 10.5257,
+  },
 ];
