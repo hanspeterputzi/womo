@@ -386,4 +386,11 @@ export const PLAETZE = [
     hinweis: 'Offen 2027: nicht genannt. Zufahrt laut Dritten eng (7 m kam durch); Höhengrenze unbelegt: vor Buchung fragen. Hunde willkommen. +39 0187 808465',
     link: 'https://www.campingacquadolce.com/it/piazzole', foto: 'platz-acquadolce.jpg', lat: 44.1667, lon: 9.6133,
   },
+  {
+    id: 'brevedent', titel: 'Castel Camping Le Brévedent', ort: 'Le Brévedent (Calvados, Normandie)', land: 'Frankreich', region: 'Ausland', art: 'Campingplatz',
+    text: '4-Sterne-Platz (6 ha) im Pays d\'Auge mit See mitten im Platz. Angeln im See, Kanus, Veloverleih, markierte Wanderwege ab Platz. Restaurant (Mai bis Sept.), Café, Épicerie mit frischem Brot. Beheiztes Bad. Küste und Landungsstrände in der Nähe.',
+    preis: '2027 nicht einsehbar. Richtwert Dritte: ca. EUR 26.50 pro Nacht (Hochsaison, 2 Erw., Strom)', preisStand: '2026-12-02', strom: 'ja', wc: 'ja', dusche: 'ja',
+    hinweis: 'Offen 23.4.–18.9.2027. Plätze ca. 100 m², Strom 10 A. Ver-/Entsorgung und Höhengrenze nicht belegt: vor Buchung fragen. +33 2 31 64 72 88',
+    link: 'https://www.campinglebrevedent.com/locations-vacances-normandie/reservation-emplacements-camping/', foto: 'platz-brevedent.jpg', lat: 49.225, lon: 0.3053,
+  },
 ];
